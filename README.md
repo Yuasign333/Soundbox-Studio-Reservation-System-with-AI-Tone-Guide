@@ -62,3 +62,11 @@ This code depends on Base44 (`@/api/base44Client` and the entities `Room`, `Gear
 - Princess Fiona O. Bofill
 
 Submitted to Vergilio De Villa Jr., December 7, 2026.
+
+<img width="1908" height="927" alt="image" src="https://github.com/user-attachments/assets/13c3abc9-107c-4101-be45-8b1863017b0e" />
+
+<img width="1900" height="898" alt="image" src="https://github.com/user-attachments/assets/a1e300d5-75ea-403b-abad-ab27ce25bb24" />
+
+
+
+
