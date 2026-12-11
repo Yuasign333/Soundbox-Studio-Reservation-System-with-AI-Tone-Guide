@@ -1,4 +1,4 @@
-<img width="1275" height="1650" alt="System Integration Finals (Thesis Format) (15)_page-0016" src="https://github.com/user-attachments/assets/13612ef7-37f1-477d-b435-f56477714554" /># Soundbox Studio Reservation System with AI Tone Guide
+
 
 A web-based jam room booking and gear recommendation platform for **Soundbox Studio**, a hypothetical band rehearsal studio in Las Piñas City.
 Academic project for **System Integration and Architecture** (BSIT), Southville International School and Colleges.
@@ -75,6 +75,8 @@ This code depends on Base44 (`@/api/base44Client` and the entities `Room`, `Gear
 - Princess Fiona O. Bofill
 
 Submitted to Vergilio De Villa Jr., December 7, 2026.
+
+<img width="1275" height="1650" alt="System Integration Finals (Thesis Format) (15)_page-0016" src="https://github.com/user-attachments/assets/13612ef7-37f1-477d-b435-f56477714554" /># Soundbox Studio Reservation System with AI Tone Guide
 
 <img width="1908" height="927" alt="image" src="https://github.com/user-attachments/assets/13c3abc9-107c-4101-be45-8b1863017b0e" />
 
