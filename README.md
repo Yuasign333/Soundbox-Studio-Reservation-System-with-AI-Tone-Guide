@@ -76,11 +76,13 @@ This code depends on Base44 (`@/api/base44Client` and the entities `Room`, `Gear
 
 Submitted to Vergilio De Villa Jr., December 7, 2026.
 
-<img width="1275" height="1650" alt="System Integration Finals (Thesis Format) (15)_page-0016" src="https://github.com/user-attachments/assets/13612ef7-37f1-477d-b435-f56477714554" /># Soundbox Studio Reservation System with AI Tone Guide
+
 
 <img width="1908" height="927" alt="image" src="https://github.com/user-attachments/assets/13c3abc9-107c-4101-be45-8b1863017b0e" />
 
 <img width="1900" height="898" alt="image" src="https://github.com/user-attachments/assets/a1e300d5-75ea-403b-abad-ab27ce25bb24" />
+
+<img width="1275" height="1650" alt="System Integration Finals (Thesis Format) (15)_page-0016" src="https://github.com/user-attachments/assets/13612ef7-37f1-477d-b435-f56477714554" /># Soundbox Studio Reservation System with AI Tone Guide
 
 <img width="1275" height="1650" alt="System Integration Finals (Thesis Format) (15)_page-0019" src="https://github.com/user-attachments/assets/ed23c904-1bd4-463c-8dbd-ed9be36ec24a" />
 ![Uploading System Integration Finals (Thesis Format) <img width="1275" height="1650" alt="System Integration Finals (Thesis Format) (15)_page-0018" src="https://github.com/user-attachments/assets/b2281059-5853-45d5-90b7-d2702036ac4e" />
